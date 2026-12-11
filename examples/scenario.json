@@ -1,0 +1,24 @@
+{
+  "claim": "The public archive opened on Saturday.",
+  "rules": {
+    "witnesses": [
+      "0x1111111111111111111111111111111111111111",
+      "0x2222222222222222222222222222222222222222"
+    ],
+    "threshold": 1,
+    "submit_seconds": 180,
+    "review_seconds": 300
+  },
+  "witness_a": {
+    "source_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "evidence": [
+      "Opening record: the public archive opened on Saturday."
+    ]
+  },
+  "witness_b": {
+    "source_digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "evidence": [
+      "Opening record: the archive opened Sunday and was closed all Saturday."
+    ]
+  }
+}
